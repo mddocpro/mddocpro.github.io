@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MdDocPro — Obsidian Markdown থেকে PDF</title>
+<meta name="description" content="Obsidian Markdown নোট থেকে সাজানো PDF বানানোর ফ্রি Windows অ্যাপ।">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fafaf9;--card:#fff;--text:#1c1917;--muted:#57534e;--line:#e7e5e4;--accent:#6d28d9;--on:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#121113;--card:#1c1b1f;--text:#f5f5f4;--muted:#a8a29e;--line:#302e33;--accent:#a78bfa;--on:#17111f}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Hind Siliguri',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+.wrap{max-width:920px;margin:auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding-top:18px;padding-bottom:18px}
+a{color:var(--accent)}
+.logo{font-weight:700;font-size:1.2rem}
+.hero{text-align:center;padding-top:56px;padding-bottom:48px}
+h1{font-size:clamp(1.9rem,6vw,3rem);line-height:1.3;margin-bottom:14px}
+.hero p{color:var(--muted);max-width:560px;margin:0 auto 26px}
+.btn{display:inline-block;background:var(--accent);color:var(--on);padding:12px 28px;border-radius:10px;font-weight:700;text-decoration:none}
+small{display:block;margin-top:10px;color:var(--muted)}
+h2{text-align:center;margin:24px 0 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.card p,li{color:var(--muted)}
+ol{max-width:480px;margin:auto;padding-left:22px}
+footer{border-top:1px solid var(--line);margin-top:56px;padding-top:22px;padding-bottom:30px;text-align:center;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <span class="logo">MdDocPro</span>
+  <a href="#features">ফিচার</a>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <h1>আপনার Markdown নোট,<br>সাজানো PDF-এ</h1>
+    <p>Obsidian-এর নোট লিখুন বা খুলুন, লাইভ প্রিভিউতে দেখে নিন, তারপর PDF বানান।</p>
+    <a class="btn" id="download" href="#">Windows-এর জন্য ডাউনলোড</a>
+    <small>ভার্সন v1.15.40 · ফ্রি</small>
+  </section>
+
+  <h2 id="features">যা যা পাবেন</h2>
+  <div class="grid">
+    <div class="card"><h3>এডিটর ও লাইভ প্রিভিউ</h3><p>অ্যাপের ভেতরেই লিখুন আর পাশে ফলাফল দেখুন।</p></div>
+    <div class="card"><h3>Callout</h3><p>Obsidian callout-এর অবস্থান ও আকার নিজের মতো ঠিক করুন।</p></div>
+    <div class="card"><h3>কোড ব্লক</h3><p>লাইন নম্বরসহ কোড, সাথে wrap ও সাইজ নিয়ন্ত্রণ।</p></div>
+    <div class="card"><h3>Mermaid ডায়াগ্রাম</h3><p>ডায়াগ্রাম বসান, সরান ও ছোট-বড় করুন।</p></div>
+    <div class="card"><h3>ছবি ও টেবিল</h3><p>ছবি ও টেবিলের অবস্থান ও আকার সাজান।</p></div>
+    <div class="card"><h3>সূচিপত্র</h3><p>পেজ নম্বরসহ Table of Contents।</p></div>
+  </div>
+
+  <h2>তিন ধাপে PDF</h2>
+  <ol>
+    <li>MdDocPro ইনস্টল করুন।</li>
+    <li>Markdown ফাইল খুলুন বা নতুন করে লিখুন।</li>
+    <li>প্রিভিউ দেখে PDF এক্সপোর্ট করুন।</li>
+  </ol>
+</main>
+<footer class="wrap">Developed by Asadullah Atik · <a href="https://github.com/AsadullahAtik">GitHub</a></footer>
+
+<script>
+// এখানে ইনস্টলারের Google Drive লিংক বসান
+const DOWNLOAD_URL = "";
+const btn = document.getElementById("download");
+if (DOWNLOAD_URL) btn.href = DOWNLOAD_URL;
+else btn.addEventListener("click", e => { e.preventDefault(); alert("ডাউনলোড লিংক এখনো যোগ করা হয়নি।"); });
+</script>
+</body>
+</html>
